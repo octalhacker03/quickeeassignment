@@ -2,7 +2,7 @@
 
 A five-screen mock shopping flow (listing → bag → coupons → checkout → success) for a store that sells salvaged space junk. No backend, no build step.
 
-**Live:** <add your Vercel URL>
+**Live:** https://quickeeassignmentdp.vercel.app
 
 ## Stack
 Plain HTML, CSS and ES modules. No framework, no bundler, no dependencies.
